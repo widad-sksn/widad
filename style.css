@@ -13,7 +13,8 @@
   --kabut: #b8c9e4; /* teks sekunder di latar gelap */
   --redup: #43546d; /* teks sekunder di latar terang */
   --awan: #e4edfb; /* latar biru sangat muda */
-  --display: 'Grenze Gotisch', 'Palatino Linotype', serif;
+  --display: 'Grenze Gotisch', 'Palatino Linotype', serif; /* nama Widad */
+  --judul: 'Grenze', 'Palatino Linotype', serif; /* judul bagian */
   --body: 'Hanken Grotesk', 'Segoe UI', sans-serif;
   --pad: clamp(20px, 5vw, 80px);
   --gap-y: clamp(72px, 10vw, 144px);
@@ -38,7 +39,7 @@ button, input, textarea { font: inherit; color: inherit; }
 ::selection { background: var(--aksen); color: var(--malam); }
 
 h2 {
-  font: 600 clamp(2.75rem, 6.4vw, 5.5rem)/0.95 var(--display);
+  font: 700 clamp(2.6rem, 5.8vw, 5rem)/1 var(--judul);
   text-wrap: balance;
 }
 h3 { font: 700 1.4rem/1.2 var(--body); letter-spacing: -0.015em; text-wrap: balance; }
@@ -139,7 +140,7 @@ h3 { font: 700 1.4rem/1.2 var(--body); letter-spacing: -0.015em; text-wrap: bala
   gap: 32px;
   padding: 0 var(--pad) 40px;
 }
-.hero-text .who { font: 600 1.9rem/1.1 var(--display); margin-bottom: 8px; }
+.hero-text .who { font: 700 1.8rem/1.1 var(--judul); margin-bottom: 8px; }
 .hero-text .what { font-size: 1rem; line-height: 1.5; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
@@ -287,7 +288,7 @@ footer { background: var(--malam); padding: 32px var(--pad); display: flex; flex
   .nav { gap: 8px; padding-block: 8px; }
   .links { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 0; background: var(--malam); padding: 8px var(--pad) 28px; }
   .open .links { display: flex; }
-  .links a { font: 600 2rem/1.2 var(--display); padding: 8px 0; align-self: flex-start; }
+  .links a { font: 700 1.9rem/1.25 var(--judul); padding: 8px 0; align-self: flex-start; }
 
   .stage { --w: min(136vw, 76svh); }
   .name { font-size: min(41vw, 34svh); top: 84px; }
