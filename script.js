@@ -2,6 +2,8 @@
 const translations = {
   id: {
     'nav.home': 'Beranda',
+    'hero.imgLabel': 'Ahmad Widad menunggang naga',
+    'skills.label': 'Keahlian',
     'nav.about': 'Tentang',
     'nav.experience': 'Pengalaman',
     'nav.contact': 'Kontak',
@@ -144,6 +146,8 @@ const translations = {
     'contact.note': 'This button opens your email app with the message filled in.',
     'contact.opened': 'Your email is ready. If no email app opened, write to ahmadwidad54@gmail.com.',
     'nav.skills': 'Skills',
+    'hero.imgLabel': 'Ahmad Widad riding a dragon',
+    'skills.label': 'Skills',
     'nav.work': 'Projects',
     'nav.menu': 'Open menu',
     'skip': 'Skip to content'
@@ -154,9 +158,10 @@ const $ = (s) => document.querySelector(s);
 const $$ = (s) => document.querySelectorAll(s);
 
 // Bahasa
-let currentLang = 'id';
+// Isi index.html ditulis dalam bahasa Inggris (bahasa awal); pilihan pengunjung disimpan
+let currentLang = 'en';
 function applyLanguage(lang) {
-  currentLang = lang === 'en' ? 'en' : 'id';
+  currentLang = lang === 'id' ? 'id' : 'en';
   try { localStorage.setItem('widad-lang', currentLang); } catch {}
   document.documentElement.lang = currentLang;
   const dict = translations[currentLang];
@@ -169,7 +174,7 @@ function applyLanguage(lang) {
 $$('[data-lang]').forEach((b) => b.addEventListener('click', () => applyLanguage(b.dataset.lang)));
 let saved = null;
 try { saved = localStorage.getItem('widad-lang'); } catch {}
-if (saved === 'en') applyLanguage('en');
+if (saved === 'id') applyLanguage('id');
 
 // Menu mobile
 const nav = $('#nav');
